@@ -24,7 +24,7 @@ Listed works here may or may not be implemented in the future.
 
 ### Website
 
-My website.
+My website. I'll keep this concise.
 
 ### RabbitMQ
 
