@@ -1,0 +1,33 @@
+# IDE
+.vscode
+.idea
+*.iml
+.DS_Store
+
+# Environment variables / Secrets
+env
+.env
+.env.local
+.env.*.local
+**/application-secret.yml
+postgres_data/
+
+# Maven outputs
+**/target/
+
+# Node
+**/node_modules/
+**/dist/
+**/.next/
+**/build/
+*.tsbuildinfo
+
+# Logs
+*.log
+logs/
+
+# Docker -  PostgreSQL
+postgres_data/
+
+##
+.claude

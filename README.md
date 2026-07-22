@@ -1,34 +1,45 @@
 # Kosmos Trail
 
+[![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/kosmostree/kosmos-trail/blob/main/README.md)
+[![日本語](https://img.shields.io/badge/lang-日本語-green.svg)](https://github.com/kosmostree/kosmos-trail/blob/main/docs/README.ja.md)
+[![한국어](https://img.shields.io/badge/lang-한국어-yellow.svg)](https://github.com/kosmostree/kosmos-trail/blob/main/docs/README.ko.md)
+
 - [Kosmos Trail](#kosmos-trail)
   - [About](#about)
   - [Structure](#structure)
-  - [Future Works](#future-works)
-    - [Website](#website)
-    - [RabbitMQ](#rabbitmq)
+    - [kybernetes](#kybernetes)
+    - [pyloros](#pyloros)
+  - [Planned features](#planned-features)
+    - [MQTT-based messenger service](#mqtt-based-messenger-service)
+    - [](#)
   - [Attribution](#attribution)
 
 ## About
 
-Hello, this is my landing page. This project is inteded to serve as the central gateway for my projects.
+Hello, this is my landing page. This project is intended to serve as the central gateway and a clean UI for my projects.
 
 ## Structure
 
-I am planning to keep my website and most of the web-facing services in this single repository.
+I am planning to keep my clients and many of the web-facing services in this single repository.
 
-The website will be a concise landing platform for incoming traffics via web.
+### kybernetes
 
-## Future Works
+The main web client. Based on React, I am planning to port it to other platforms using Tauri2.
 
-Listed works here may or may not be implemented in the future.
+### pyloros
 
-### Website
+Central gateway server written in FastAPI. This service will handle incoming requests and auth.
 
-My website. I'll keep this concise.
+## Planned features
 
-### RabbitMQ
+Listed here are planned future works.
 
-Handles internal communication.
+### MQTT-based messenger service
+
+A MQTT-based messenger used to 
+
+### 
+
 
 ## Attribution
 
